@@ -288,9 +288,10 @@ ReactDOM.createRoot(document.getElementById('root')).render(
 
 ## OUTPUT
 
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
+<img width="1057" height="747" alt="Screenshot 2026-12-07 161919" src="https://github.com/user-attachments/assets/9a9ae801-bf56-4fbc-b480-f30c47520b03" />
+<img width="1001" height="742" alt="Screenshot 2026-12-07 161852" src="https://github.com/user-attachments/assets/92dc2a01-60be-46c6-b59d-58e2729cf49c" />
+<img width="1014" height="756" alt="Screenshot 2026-12-07 161839" src="https://github.com/user-attachments/assets/34d7221a-dc2e-496e-be20-e5d879f868d1" />
+
 
 ## RESULT
 The program for creating Image Carousel using React is executed successfully.
